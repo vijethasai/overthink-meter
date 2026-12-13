@@ -1,0 +1,38 @@
+{
+  "all_100": {
+    "n": 100,
+    "n_truncated": 9,
+    "n_no_final_answer": 8,
+    "n_truncated_after_correct": 6,
+    "acc_nocot": 22.0,
+    "acc_actual": 84.0,
+    "acc_optimal": 93.0,
+    "H": 9.0,
+    "len_actual": 136.9,
+    "len_optimal": 47.01,
+    "verbose_share_of_solved": 0.9032,
+    "harmful_share_of_solved": 0.0968,
+    "wasted_mean": 96.66,
+    "transitions": {"C->W": 109, "W->W": 3238, "W->C": 171, "C->C": 4165},
+    "acc_vote": 77.0,
+    "acc_vote_recency": 77.0,
+    "stop@2": {"acc": 27.0, "len": 3.38, "H": 5.0},
+    "stop@5": {"acc": 50.0, "len": 13.27, "H": 6.0}
+  },
+  "excluding_truncated_91": {
+    "n": 91,
+    "acc_nocot": 23.08,
+    "acc_actual": 92.31,
+    "acc_optimal": 95.60,
+    "H": 3.30,
+    "len_actual": 88.75,
+    "len_optimal": 28.14,
+    "verbose_share_of_solved": 0.9655,
+    "harmful_share_of_solved": 0.0345,
+    "wasted_mean": 63.39,
+    "transitions": {"C->W": 72, "W->W": 2332, "W->C": 135, "C->C": 3794},
+    "acc_vote": 81.32,
+    "stop@2": {"acc": 29.67, "len": 2.68, "H": 4.40},
+    "stop@5": {"acc": 50.55, "len": 9.43, "H": 5.49}
+  }
+}
